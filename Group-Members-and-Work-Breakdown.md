@@ -7,7 +7,7 @@
 
 ### Monday
 * Ara
-> * hello
+> hello
 * Ben
 * Mo
 * Neil
