@@ -19,7 +19,7 @@
   * Trip Collection
 * Mo
   * User Collection
-  *Schema Setup
+  * Schema Setup
 * Neil
   * New Trip Form
   * Trip Splash
@@ -37,13 +37,20 @@
 
 ### Thursday
 * Ara
-   *  things todo
+  * Event API integration
+  * Rendering event API object
+  * Help Neil
 * Ben
-  * things todo
+  * Deconstructing foreign flight/housing API objects
+  * Adding flight/housing object to users collection
 * Mo
-  * things todo
+  * Deconstructing foreign event API objects
+  * Adding flight object to users collection
+  * Help Ben
 * Neil
-  * things todo
+  * Flight API integration 
+  * AirBnB API integration
+  * Rendering flight/housing API objects 
 
 ### Friday
 * Ara
