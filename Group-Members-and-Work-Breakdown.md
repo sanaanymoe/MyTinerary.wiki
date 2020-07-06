@@ -9,6 +9,7 @@
 * Groupthink
 * Github repository setup
 * Work breakdown mapping
+* Finalizing API sources
 
 ### Tuesday
 * Ara
