@@ -54,6 +54,6 @@
   * Rendering flight/housing API objects 
 
 ### Friday-Sun
-  * #### FlexWork™
+  * **FlexWorx™**
 
 
