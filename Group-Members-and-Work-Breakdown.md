@@ -1,6 +1,6 @@
-* Ara Baghdassarian.
-* Benjamin Giller.
-* Mohamed Sanaany.
-* Neil Khadka.
+* Ara Baghdassarian -Users Frontend
+* Benjamin Giller -Trips Backend
+* Mohamed Sanaany -Users Backend
+* Neil Khadka -Trips Frontend
 
 
