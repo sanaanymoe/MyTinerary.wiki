@@ -6,13 +6,13 @@
 * **Neil Khadka** // Trip Frontend
 
 ### Monday
-> Ara
+* Ara
 >> things todo
-> Ben
+* Ben
 >> things todo
-> Mo
+* Mo
 >> things todo
-> Neil
+* Neil
 >> things todo
 
 ### Tuesday
