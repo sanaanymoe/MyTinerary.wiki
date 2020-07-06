@@ -1,3 +1,7 @@
+* **MongoDB**
+* **Express**
+* **React** 
+* **Node**
 
 ## Flights API
 * TripAdvisor
