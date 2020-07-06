@@ -6,7 +6,7 @@
 * **Neil Khadka** // Trip Frontend
 
 ### Monday
-* Groupthink
+* Groupthink and wireframing
 * Github repository setup
 * Work breakdown mapping
 * Finalizing API sources
