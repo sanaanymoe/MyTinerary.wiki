@@ -1,8 +1,16 @@
 ### Members and Focus
 
-* Ara Baghdassarian -Users Frontend
-* Benjamin Giller -Trips Backend
-* Mohamed Sanaany -Users Backend
-* Neil Khadka -Trips Frontend
+* Ara Baghdassarian // User Frontend
+* Benjamin Giller // Trip Backend
+* Mohamed Sanaany // User Backend
+* Neil Khadka // Trip Frontend
 
 ### Monday
+
+### Tuesday
+
+### Wednesday
+
+### Thursday
+
+### Friday
