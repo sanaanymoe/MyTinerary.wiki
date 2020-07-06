@@ -1,2 +1,2 @@
-* Airbnb.
+* Housing API.
 * Flights API.
