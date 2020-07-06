@@ -1,2 +1,5 @@
-* Housing API.
-* Flights API.
+# API's
+
+## Flights
+* TripAdvisor
+   * https://rapidapi.com/apidojo/api/tripadvisor1?endpoint=apiendpoint_64b987ad-f441-4efb-a4eb-5c749e4d7ba4
