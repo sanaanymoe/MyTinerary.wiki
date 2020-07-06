@@ -1,9 +1,9 @@
 ### Members and Focus
 
-* Ara Baghdassarian // User Frontend
-* Benjamin Giller // Trip Backend
-* Mohamed Sanaany // User Backend
-* Neil Khadka // Trip Frontend
+* **Ara Baghdassarian** // User Frontend
+* **Benjamin Giller** // Trip Backend
+* **Mohamed Sanaany** // User Backend
+* **Neil Khadka** // Trip Frontend
 
 ### Monday
 
