@@ -6,14 +6,9 @@
 * **Neil Khadka** // Trip Frontend
 
 ### Monday
-* Ara
-   *  things todo
-* Ben
-  * things todo
-* Mo
-  * things todo
-* Neil
-  * things todo
+* Groupthink
+* Github repository setup
+* Work breakdown mapping
 
 ### Tuesday
 * Ara
