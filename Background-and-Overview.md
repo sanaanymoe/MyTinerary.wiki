@@ -1,3 +1,3 @@
-* Travel planning app that incorporates flight and housing data.
+# MyTinerary Overview 
 
-* It lets you keep track of your flight, housing and activity data all kept in a calendar format.  
+**MyTinerary** is a web application that revolutionizes the way we think about travel. Users can sign up for a **MyTinerary** account and then view a gallery of trips that they have created. When creating a new trip, a user can select their travel destination and then access flight, housing, and event components. A user can see a list of flights, housing options, and local events and add these features to their trip planner. After adding travel criteria to their trip, the user may then access a filled out calendar that gives them a day by day overview of their trip itinerary. A user can share a created trip with a friend on their **MyTinerary** friend's list. The friend can then choose to accept the trip and add it to their own trips.
