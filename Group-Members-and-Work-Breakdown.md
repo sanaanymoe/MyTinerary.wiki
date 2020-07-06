@@ -7,7 +7,7 @@
 
 ### Monday
 * Ara
- *  things todo
+   *  things todo
 * Ben
 * * things todo
 * Mo
