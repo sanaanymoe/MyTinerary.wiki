@@ -27,9 +27,9 @@
   * New User Form
   * User Splash
 * Ben
-  * things todo
+  * Trip Express Route
 * Mo
-  * things todo
+  * User Auth
 * Neil
   * Trip Splash
 
