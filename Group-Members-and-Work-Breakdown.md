@@ -7,13 +7,13 @@
 
 ### Monday
 * Ara
->> things todo
+* *  things todo
 * Ben
->> things todo
+* * things todo
 * Mo
->> things todo
+* * things todo
 * Neil
->> things todo
+* * things todo
 
 ### Tuesday
 
