@@ -14,6 +14,7 @@
 ### Tuesday
 * Ara
   * New Session Form
+  * User Splash
 * Ben
   * Schema setup
   * Trip Collection
@@ -52,12 +53,7 @@
   * AirBnB API integration
   * Rendering flight/housing API objects 
 
-### Friday
-* Ara
-   *  things todo
-* Ben
-  * things todo
-* Mo
-  * things todo
-* Neil
-  * things todo
+### Friday-Sun
+  * #### FlexWork™
+
+
