@@ -15,9 +15,11 @@
 * Ara
   * New Session Form
 * Ben
+  * Schema setup
   * Trip Collection
 * Mo
   * User Collection
+  *Schema Setup
 * Neil
   * New Trip Form
   * Trip Splash
