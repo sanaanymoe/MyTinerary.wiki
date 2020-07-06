@@ -16,9 +16,41 @@
   * things todo
 
 ### Tuesday
+* Ara
+   *  things todo
+* Ben
+  * things todo
+* Mo
+  * things todo
+* Neil
+  * things todo
 
 ### Wednesday
+* Ara
+   *  things todo
+* Ben
+  * things todo
+* Mo
+  * things todo
+* Neil
+  * things todo
 
 ### Thursday
+* Ara
+   *  things todo
+* Ben
+  * things todo
+* Mo
+  * things todo
+* Neil
+  * things todo
 
 ### Friday
+* Ara
+   *  things todo
+* Ben
+  * things todo
+* Mo
+  * things todo
+* Neil
+  * things todo
