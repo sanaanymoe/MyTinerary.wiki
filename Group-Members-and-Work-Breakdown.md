@@ -6,8 +6,8 @@
 * **Neil Khadka** // Trip Frontend
 
 ### Monday
-* Ara
-> hello
+> Ara
+>> hello
 * Ben
 * Mo
 * Neil
