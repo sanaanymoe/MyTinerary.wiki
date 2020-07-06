@@ -13,8 +13,7 @@
 
 ### Tuesday
 * Ara
-  * New User Form
-  * User Splash
+  * New Session Form
 * Ben
   * Trip Collection
 * Mo
@@ -25,13 +24,14 @@
 
 ### Wednesday
 * Ara
-   *  things todo
+  * New User Form
+  * User Splash
 * Ben
   * things todo
 * Mo
   * things todo
 * Neil
-  * things todo
+  * Trip Splash
 
 ### Thursday
 * Ara
